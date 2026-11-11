@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,opengl,unreal,unity,cs,rust,tauri,react,ts,nextjs,python,supabase&perline=12" alt="Stack">
+  <img src="https://skillicons.dev/icons?i=cpp,opengl,unreal,unity,cs,rust,tauri,react,ts,nextjs,python,kotlin,androidstudio,supabase&perline=14" alt="Stack">
 </p>
 
 ---
@@ -66,6 +66,15 @@ A desktop cockpit around Claude Code: dashboard, **per-project kanban**, an **AI
   <img src="assets/shots/cc-tablero.webp" width="40%" alt="Kanban board">
   <img src="assets/shots/cc-zonas.webp" width="40%" alt="AI router zones">
 </p>
+
+## 📱 PupusPhone
+
+Hands-free voice assistant that lets **Claude control an Android phone** like a phone call: open apps, queue songs, read and reply to messages, navigate. An `AccessibilityService` exposes the screen, an **MCP server** turns it into tools, and a voice bridge keeps one Claude Code process talking to you — from a PC over Tailscale or entirely on the phone with Termux.
+
+`Kotlin` `Android` `MCP` `Node.js` `Claude Code`
+
+<p align="center"><img src="assets/pupusphone.webp" alt="PupusPhone: conversation, floating bubble and car mode"></p>
+<p align="center"><sub>Illustrative mockups of the app in use.</sub> · <a href="https://github.com/SkiTemplar/PupusPhone">📦 Repository</a></p>
 
 ## 🏝️ Procedural Terrain
 
@@ -195,10 +204,6 @@ The **live website of a dry cleaner** in San Sebastián de los Reyes (Madrid), w
 </td>
 </tr>
 </table>
-
-## 📱 Also
-
-- **[PupusPhone](https://github.com/SkiTemplar/PupusPhone)** — hands-free voice assistant that lets Claude control an Android phone (MCP + AccessibilityService), with a car mode for Android Auto.
 
 ---
 
