@@ -34,7 +34,7 @@ Several Claude Code sessions in one window. When Claude hits its usage limit, **
 
 `Tauri 2` `React 19` `Rust`
 
-[▶ Watch it on the portfolio](https://rodrigofernandezcarnicer.com/#sessions)
+[▶ Watch it on the portfolio](https://rodrigofernandezcarnicer.com/sessions/)
 
 </td>
 </tr>
@@ -51,11 +51,11 @@ Several Claude Code sessions in one window. When Claude hits its usage limit, **
 <tr>
 <td>
 
-A desktop cockpit around Claude Code: dashboard, **per-project kanban**, an **AI router with fallback chains**, delegation to other engines and **local memory on SQLite + FTS5**.
+A desktop cockpit around Claude Code: dashboard, **per-project kanban and session log**, a library of skills and agents, **delegation to other engines** and **local memory on SQLite + FTS5**.
 
 `Tauri 2` `React 19` `Rust` `SQLite`
 
-[📦 Repository](https://github.com/SkiTemplar/ultron-control-center) · [▶ Demo](https://rodrigofernandezcarnicer.com/#control-center)
+[📦 Repository](https://github.com/SkiTemplar/ultron-control-center) · [▶ Demo](https://rodrigofernandezcarnicer.com/control-center/)
 
 </td>
 <td width="58%"><img src="assets/control-center.webp" alt="ULTRON Control Center dashboard"></td>
@@ -64,7 +64,7 @@ A desktop cockpit around Claude Code: dashboard, **per-project kanban**, an **AI
 
 <p align="center">
   <img src="assets/shots/cc-tablero.webp" width="40%" alt="Kanban board">
-  <img src="assets/shots/cc-zonas.webp" width="40%" alt="AI router zones">
+  <img src="assets/shots/cc-delegacion.webp" width="40%" alt="Delegation chain">
 </p>
 
 ## 📱 PupusPhone
@@ -74,7 +74,7 @@ Hands-free voice assistant that lets **Claude control an Android phone** like a 
 `Kotlin` `Android` `MCP` `Node.js` `Claude Code`
 
 <p align="center"><img src="assets/pupusphone.webp" alt="PupusPhone: conversation, floating bubble and car mode"></p>
-<p align="center"><sub>Illustrative mockups of the app in use.</sub> · <a href="https://github.com/SkiTemplar/PupusPhone">📦 Repository</a></p>
+<p align="center"><sub>Illustrative mockups of the app in use.</sub> · <a href="https://github.com/SkiTemplar/PupusPhone">📦 Repository</a> · <a href="https://rodrigofernandezcarnicer.com/pupusphone/">▶ Watch it on the portfolio</a></p>
 
 ## 🏝️ Procedural Terrain
 
@@ -87,7 +87,7 @@ A **10 × 10 km island grown from a single seed**: tectonic uplift, stream-power
 
 `C++20` `OpenGL 4.6` `GLSL`
 
-[▶ Watch it on the portfolio](https://rodrigofernandezcarnicer.com/#terrain)
+[▶ Watch it on the portfolio](https://rodrigofernandezcarnicer.com/procedural-terrain/)
 
 </td>
 </tr>
