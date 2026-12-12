@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://rodrigo-portfolio-sigma.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-rodrigo--portfolio-111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://rodrigofernandezcarnicer.com/"><img src="https://img.shields.io/badge/Portfolio-rodrigofernandezcarnicer.com-111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/rodrigo-fern%C3%A1ndez-carnicer-671b02274/"><img src="https://img.shields.io/badge/LinkedIn-Rodrigo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
@@ -34,7 +34,7 @@ Several Claude Code sessions in one window. When Claude hits its usage limit, **
 
 `Tauri 2` `React 19` `Rust`
 
-[▶ Watch it on the portfolio](https://rodrigo-portfolio-sigma.vercel.app/#sessions)
+[▶ Watch it on the portfolio](https://rodrigofernandezcarnicer.com/#sessions)
 
 </td>
 </tr>
@@ -55,7 +55,7 @@ A desktop cockpit around Claude Code: dashboard, **per-project kanban**, an **AI
 
 `Tauri 2` `React 19` `Rust` `SQLite`
 
-[📦 Repository](https://github.com/SkiTemplar/ultron-control-center) · [▶ Demo](https://rodrigo-portfolio-sigma.vercel.app/#control-center)
+[📦 Repository](https://github.com/SkiTemplar/ultron-control-center) · [▶ Demo](https://rodrigofernandezcarnicer.com/#control-center)
 
 </td>
 <td width="58%"><img src="assets/control-center.webp" alt="ULTRON Control Center dashboard"></td>
@@ -87,7 +87,7 @@ A **10 × 10 km island grown from a single seed**: tectonic uplift, stream-power
 
 `C++20` `OpenGL 4.6` `GLSL`
 
-[▶ Watch it on the portfolio](https://rodrigo-portfolio-sigma.vercel.app/#terrain)
+[▶ Watch it on the portfolio](https://rodrigofernandezcarnicer.com/#terrain)
 
 </td>
 </tr>
@@ -109,7 +109,7 @@ Raymarched **fractal worlds you fly through** — Mandelbulb, Romanescu, crystal
 
 `GLSL` `OpenGL` `Unreal Engine 5.6`
 
-[▶ Watch it on the portfolio](https://rodrigo-portfolio-sigma.vercel.app/#fractals)
+[▶ Watch it on the portfolio](https://rodrigofernandezcarnicer.com/#fractals)
 
 </td>
 <td width="58%"><img src="assets/menger-ue5.webp" alt="Infinite Menger sponge in UE5"></td>
@@ -134,7 +134,7 @@ A hallway with **four doors that open onto other worlds**, rendered live through
 
 `Unreal Engine 5.6` `C++`
 
-[▶ Watch it on the portfolio](https://rodrigo-portfolio-sigma.vercel.app/#liminal)
+[▶ Watch it on the portfolio](https://rodrigofernandezcarnicer.com/#liminal)
 
 </td>
 </tr>
@@ -182,7 +182,7 @@ A sliding-marble puzzle for Android with **1,570 generated, solved and graded le
   <img src="assets/shots/marble-capitulos.webp" width="31%" alt="Chapters">
 </p>
 
-[▶ Watch it on the portfolio](https://rodrigo-portfolio-sigma.vercel.app/#marble)
+[▶ Watch it on the portfolio](https://rodrigofernandezcarnicer.com/#marble)
 
 </td>
 </tr>
@@ -208,5 +208,5 @@ The **live website of a dry cleaner** in San Sebastián de los Reyes (Madrid), w
 ---
 
 <p align="center">
-  <a href="https://rodrigo-portfolio-sigma.vercel.app/"><b>See every project running on the portfolio →</b></a>
+  <a href="https://rodrigofernandezcarnicer.com/"><b>See every project running on the portfolio →</b></a>
 </p>
