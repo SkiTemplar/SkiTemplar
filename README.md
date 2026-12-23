@@ -127,14 +127,14 @@ Raymarched **fractal worlds you fly through** — Mandelbulb, Romanescu, crystal
 
 <table>
 <tr>
-<td width="58%"><img src="assets/blackhole.webp" alt="Black hole with a bright accretion disk bent over its shadow"></td>
+<td width="58%"><img src="assets/blackhole.webp" alt="Falling towards a black hole: the sky bends into rings around its bright disk"></td>
 <td>
 
 A **spinning (Kerr) black hole** in real time: every pixel follows its ray of light back through curved spacetime on the GPU. The shadow it draws matches the analytic edge to **under 1 px** at the three spins tested.
 
 `Unreal Engine 5.6` `C++20` `HLSL`
 
-[📦 Repository](https://github.com/SkiTemplar/blackhole) · [▶ See it on the portfolio](https://rodrigofernandezcarnicer.com/#blackhole)
+[📦 Repository](https://github.com/SkiTemplar/blackhole) · [▶ Watch it on the portfolio](https://rodrigofernandezcarnicer.com/#blackhole)
 
 </td>
 </tr>
@@ -142,7 +142,7 @@ A **spinning (Kerr) black hole** in real time: every pixel follows its ray of li
 
 <p align="center">
   <img src="assets/shots/bh-m87.webp" width="32%" alt="Simulated M87*, translucent gas">
-  <img src="assets/shots/bh-eht.webp" width="32%" alt="Simulated M87* at the resolution of the Event Horizon Telescope">
+  <img src="assets/shots/bh-eht.webp" width="32%" alt="Simulated M87* blurred down to the resolution of the Event Horizon Telescope">
   <img src="assets/shots/bh-no-disk.webp" width="32%" alt="Black hole without a disk">
 </p>
 <p align="center"><sub>Simulations, not telescope photographs; the gas parameters were chosen to match the ring sizes the EHT measured. Sky: NASA/Goddard Space Flight Center Scientific Visualization Studio, Gaia DR2 (ESA/Gaia/DPAC). Stars: Hipparcos (ESA, 1997).</sub></p>
